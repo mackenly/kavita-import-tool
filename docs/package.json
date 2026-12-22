@@ -9,8 +9,8 @@
   },
   "scripts": {
     "dev": "next dev",
-    "build": "next build",
-    "pages:build": "next build",
+    "build": "next build && pagefind --site out --output-path out/_pagefind",
+    "pages:build": "pnpm run build",
     "start": "next start",
     "e2e": "playwright test -c e2e/playwright.config.ts"
   },
@@ -34,6 +34,13 @@
   "devDependencies": {
     "@playwright/test": "^1.48.2",
     "@types/node": "22.10.3",
+    "pagefind": "^1.6.0",
     "typescript": "^5.4.5"
+  },
+  "pnpm": {
+    "overrides": {
+      "nextra>zod": "~4.3.6",
+      "nextra-theme-docs>zod": "~4.3.6"
+    }
   }
 }
