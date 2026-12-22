@@ -9,8 +9,8 @@
   },
   "scripts": {
     "dev": "next dev",
-    "build": "next build",
-    "pages:build": "next build",
+    "build": "next build && pagefind --site out --output-path out/_pagefind",
+    "pages:build": "pnpm run build",
     "start": "next start",
     "e2e": "playwright test -c e2e/playwright.config.ts"
   },
@@ -25,15 +25,24 @@
   },
   "homepage": "https://github.com/shuding/nextra-docs-template#readme",
   "dependencies": {
-    "next": "^15.5.29",
-    "nextra": "3.3.1",
-    "nextra-theme-docs": "3.3.1",
-    "react": "^18.2.0",
-    "react-dom": "^18.2.0"
+    "next": "^16.4.6",
+    "nextra": "4.6.1",
+    "nextra-theme-docs": "4.6.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
   },
   "devDependencies": {
     "@playwright/test": "^1.65.1",
     "@types/node": "26.6.11",
-    "typescript": "^7.0.2"
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "pagefind": "^1.6.0",
+    "typescript": "^6.0.0"
+  },
+  "pnpm": {
+    "overrides": {
+      "nextra>zod": "~4.3.6",
+      "nextra-theme-docs>zod": "~4.3.6"
+    }
   }
 }
