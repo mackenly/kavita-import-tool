@@ -6,19 +6,16 @@ export default {
   "releases": {
     "title": "Releases",
     "type": "page",
-    "href": "https://github.com/mackenly/kavita-import-tool/releases",
-    "newWindow": true
+    "href": "https://github.com/mackenly/kavita-import-tool/releases"
   },
   "contact": {
     "title": "Contact",
     "type": "page",
-    "href": "https://x.com/mackenlyjones",
-    "newWindow": true
+    "href": "https://x.com/mackenlyjones"
   },
   "sponsor": {
     "title": "Sponsor",
     "type": "page",
-    "href": "https://github.com/sponsors/mackenly",
-    "newWindow": true
+    "href": "https://github.com/sponsors/mackenly"
   }
 }
